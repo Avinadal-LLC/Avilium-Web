@@ -35,7 +35,7 @@ source files:
 | Source | Data |
 |--------|------|
 | Atlas API `http://localhost:8000` | Characters, lore entries, tags |
-| Atlas DB `postgresql://atlas:atlas@localhost:5432/atlas` | Species/gender labels, tag associations, aliases, relationships |
+| Atlas DB (connection string in `POSTGRES_CONNECTION_STRING_FOR_ATLAS_PRIMARY_DATABASE`) | Species/gender labels, tag associations, aliases, relationships |
 
 ## Design System
 
