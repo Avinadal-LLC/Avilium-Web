@@ -3,10 +3,10 @@
 ## Project Overview
 
 Static HTML website showcasing characters and lore from the Avilium Universe.
-Generated from the **Atlas** content platform (`C:\Avinadal LLC\Atlas`) and deployed via GitHub Pages.
+Generated from the **Atlas** content platform (`C:\Avinadal LLC\Avilium-Database`) and deployed via GitHub Pages.
 
 **Live site:** https://avinadal-llc.github.io/Universe-of-Avilium/
-**GitHub remote:** https://github.com/Avinadal-LLC/Universe-of-Avilium.git
+**GitHub remote:** https://github.com/Avinadal-LLC/Avilium-Web.git
 **License:** CC BY-NC-SA 4.0
 
 ## Architecture
@@ -24,7 +24,7 @@ source files:
 
 ## Regenerating the Site
 
-1. Start Atlas: `cd "C:\Avinadal LLC\Atlas" && uvicorn app.main:app`
+1. Start Atlas: `cd "C:\Avinadal LLC\Avilium-Database" && uvicorn app.main:app`
 2. Install deps (first time): `pip install -r requirements.txt`
 3. Generate: `python generate.py`
 4. Preview locally: `python -m http.server 3000` → http://localhost:3000
